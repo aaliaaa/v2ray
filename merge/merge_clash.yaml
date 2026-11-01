@@ -1,7 +1,7 @@
 proxies:
 - {name: 🇨🇦CA-144.217.164.29-000, server: 144.217.164.29, port: 12000, type: ss, cipher: aes-256-gcm, password: 8JCsPssfgS8tiRwiMlhARg==}
 - {name: 🇦🇶NOWHERE-0.0.0.0-001, server: 547.rtxconfigz.shop, port: 8080, type: vmess, uuid: 44e57485-eccc-46ef-808f-cd17ac810018, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: "/@Malinda6104", tls: false, ws-headers: {Host: 547.rtxconfigz.shop}}
-- {name: 🏁RELAY-104.21.76.158-002, server: t1.620720.xyz, port: 8443, type: vmess, uuid: 516d8a7a-3f0b-41d3-bad0-246116381516, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /, tls: true, ws-headers: {Host: t1.620720.xyz}}
+- {name: 🏁RELAY-172.67.197.47-002, server: t1.620720.xyz, port: 8443, type: vmess, uuid: 516d8a7a-3f0b-41d3-bad0-246116381516, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /, tls: true, ws-headers: {Host: t1.620720.xyz}}
 - {name: 🇨🇦CA-45.154.204.7-003, server: 45.154.204.7, port: 990, type: ss, cipher: chacha20-ietf-poly1305, password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=}
 - {name: 🇺🇸US-146.19.49.251-004, server: 146.19.49.251, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: ODfxioK0VkKxTdpVQJ4rv8HglAu0vzv6}
 - {name: 🇨🇦CA-15.235.41.200-005, server: 15.235.41.200, port: 80, type: vmess, uuid: 58fe1542-5290-40ad-815a-77707a81afe5, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /IOebhLMhl1CTbFHbL95myfRX2, tls: false, ws-headers: {Host: 15.235.41.200}}
@@ -25,79 +25,294 @@ proxies:
 - {name: 🏁RELAY-104.18.17.77-023, server: hgtrojan.zabc.net, port: 2083, type: vmess, uuid: e6395c20-4571-4b34-d6b1-55a5d36e49ea, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /e6395c20, tls: true, ws-headers: {Host: hgtrojan.zabc.net}}
 - {name: 🇺🇸US-107.175.87.207-024, server: 107.175.87.207, port: 10011, type: ss, cipher: chacha20-ietf-poly1305, password: 86039b71-ba82-4ca8-838e-87086ae666de}
 - {name: 🇺🇸US-67.21.83.5-025, server: cg1c01.waimaojd.com, port: 443, type: vmess, uuid: be8e3136-b874-4085-bd23-ec3699300490, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /api/v1/graphql, tls: true, ws-headers: {Host: cg1c01.waimaojd.com}}
-- {name: 🇺🇸US-67.21.85.225-026, server: cg1c04.waimaojd.com, port: 443, type: vmess, uuid: be8e3136-b874-4085-bd23-ec3699300490, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /api/v1/graphql, tls: true, ws-headers: {Host: cg1c04.waimaojd.com}}
+- {name: 🇺🇸US-67.21.85.229-026, server: cg1c04.waimaojd.com, port: 443, type: vmess, uuid: be8e3136-b874-4085-bd23-ec3699300490, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /api/v1/graphql, tls: true, ws-headers: {Host: cg1c04.waimaojd.com}}
 - {name: 🇺🇸US-91.149.239.165-027, server: cg1c14.waimaojd.com, port: 443, type: vmess, uuid: be8e3136-b874-4085-bd23-ec3699300490, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /api/v1/graphql, tls: true, ws-headers: {Host: cg1c14.waimaojd.com}}
-- {name: 🇩🇪DE-63.180.254.10-028, server: 63.180.254.10, port: 443, type: ss, cipher: aes-256-cfb, password: amazonskr05}
-- {name: 🇭🇰HK-1.36.130.32-029, server: v10.hdacd.com, port: 30807, type: vmess, uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484, alterId: 2, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: v10.hdacd.com}}
-- {name: 🇳🇱NL-147.90.41.75-030, server: 7d0a2gz0-7a0c.aws-agent.net, port: 12103, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.40.75-031, server: 7d0a2gz0-7a0c.aws-agent.net, port: 10115, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.41.75-032, server: 7d0a2gz0-7a0c.aws-agent.net, port: 12107, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.41.76-033, server: 7d0a2gz0-7a0c.aws-agent.net, port: 12102, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.40.95-034, server: 63182sh8-4d7b.aws-agent.net, port: 10125, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.40.95-035, server: 63182sh8-4d7b.aws-agent.net, port: 10125, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.41.76-036, server: 7d0a2gz0-7a0c.aws-agent.net, port: 10135, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.40.96-037, server: 63182sh8-4d7b.aws-agent.net, port: 10155, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.41.95-038, server: 63182sh8-4d7b.aws-agent.net, port: 12122, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.41.75-039, server: 7d0a2gz0-7a0c.aws-agent.net, port: 12142, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🇳🇱NL-147.90.41.95-040, server: 63182sh8-4d7b.aws-agent.net, port: 11171, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
-- {name: 🏁RELAY-172.67.188.109-041, server: join-telegram-channel.tirexnet.kdns.fr, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.26.15.137-042, server: 104.26.15.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.26.15.137-043, server: www.speedtest.org, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🇺🇸US-216.24.57.7-044, server: 216.24.57.7, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.16.174.37-045, server: 104.16.174.37, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.73-046, server: 104.18.152.73, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.22.63-047, server: 104.18.22.63, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-172.67.74.2-048, server: www.speedtest.org, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.16.73.213-049, server: 104.16.73.213, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.26.14.137-050, server: 104.26.14.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.16.174.36-051, server: 104.16.174.36, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.16.174.117-052, server: 104.16.174.117, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.26.14.137-053, server: 104.26.14.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.143-054, server: 104.18.152.143, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.16.174.44-055, server: 104.16.174.44, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.207-056, server: 104.18.152.207, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.17.111.4-057, server: 104.17.111.4, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.208-058, server: 104.18.152.208, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-8.6.112.6-059, server: 8.6.112.6, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.219-060, server: 104.18.152.219, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.140-061, server: 104.18.152.140, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.225-062, server: 104.18.152.225, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.16.174.101-063, server: 104.16.174.101, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.23.63-064, server: www.ignitelimit.com, port: 443, type: trojan, password: humanity, skip-cert-verify: true}
-- {name: 🏁RELAY-86.38.214.205-065, server: 86.38.214.205, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.77-066, server: 104.18.152.77, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.26.15.137-067, server: 104.26.15.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.26.14.137-068, server: 104.26.14.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.187-069, server: 104.18.152.187, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.16.174.44-070, server: 104.16.174.44, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.204-071, server: 104.18.152.204, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.133-072, server: 104.18.152.133, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.12.149-073, server: 104.18.12.149, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.18.152.133-074, server: 104.18.152.133, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-188.114.97.7-075, server: 188.114.97.7, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🏁RELAY-104.26.15.137-076, server: 104.26.15.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🇺🇸US-147.90.234.133-077, server: tinkered-pennies-puppies.freesocks.work, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: hbGrpfvNrJsUmKmPbR3iY2}
-- {name: 🇭🇰HK-212.192.13.91-078, server: 212.192.13.91, port: "30129?", type: ss, cipher: aes-256-gcm, password: 7e1dd4c55bf85da5}
-- {name: 🇦🇶NOWHERE-0.0.0.0-079, server: chengbai02.ascwt179.com, port: "13223?", type: ss, cipher: aes-128-gcm, password: JVrsLLN1tkN8oXZO}
-- {name: 🇬🇧GB-82.38.31.35-080, server: 82.38.31.35, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A}
-- {name: "🇫🇷FR-"2001:bc8:32d7:225::3"-081", server: "2001:bc8:32d7:225::3", port: 55009, type: vmess, uuid: cd80d0a4-a8ef-4492-b956-da82a6cecaf9, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /0zNW56sF, tls: false, ws-headers: {Host: "2001:bc8:32d7:225::3"}}
-- {name: 🇸🇬SG-172.104.188.18-082, server: cindy52.ceoiii.com, port: 36803, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
-- {name: 🇯🇵JP-4.241.7.232-083, server: cindy50.ceoiii.com, port: 36801, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
-- {name: 🏁RELAY-104.21.88.77-084, server: blackshadow.dpdns.org, port: 443, type: trojan, password: 2bcfbfba-b446-4ad5-93ad-72af9e008f61, sni: blackshadow.dpdns.org, skip-cert-verify: true}
-- {name: 🇯🇵JP-4.241.7.232-085, server: cindy50.ceoiii.com, port: 36801, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
-- {name: 🇮🇷IR-94.182.88.61-086, server: 94.182.88.61, port: 2078, type: vmess, uuid: 8c207682-e007-4a0d-88a3-68b8638b3d10, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 94.182.88.61}}
-- {name: 🇷🇺RU-176.32.35.51-087, server: 176.32.35.51, port: "10910?", type: ss, cipher: aes-256-gcm, password: 895b4b796a357570}
-- {name: 🇷🇺RU-176.32.35.51-088, server: 176.32.35.51, port: "10916?", type: ss, cipher: aes-256-gcm, password: 895b4b796a357570}
-- {name: 🇷🇺RU-195.133.5.207-089, server: 195.133.5.207, port: "20188?", type: ss, cipher: aes-256-gcm, password: bdb313adf74c2ede}
-- {name: 🇳🇱NL-185.246.152.159-090, server: 185.246.152.159, port: 443, type: vmess, uuid: 5f72f180-b21b-4b7a-8484-240759012604, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /5f72f180-b21b-4b7a-8484-240759096785, tls: true, ws-headers: {Host: apjhdggyx.com}}
-- {name: 🇮🇷IR-2.144.21.150-091, server: 2.144.21.150, port: 2000, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🇪🇪EE-109.206.241.10-092, server: 109.206.241.10, port: 449, type: trojan, password: oiiaB38ywjEHCWRs_O_a_1113_Il_KeyyyHop_Bes1, sni: russiapower.accesscam.org, skip-cert-verify: true}
-- {name: 🇳🇱NL-185.246.152.159-093, server: 185.246.152.159, port: 443, type: vmess, uuid: 5f72f180-b21b-4b7a-8484-240759012604, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /5f72f180-b21b-4b7a-8484-240759096785, tls: true, ws-headers: {Host: apjhdggyx.com}}
-- {name: 🇦🇶CLOUDFRONT-18.238.109.113-094, server: www.true.th, port: 80, type: vmess, uuid: a150d554-e962-4632-829f-ee583ada3f95, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /htun, tls: false, ws-headers: {Host: d7pu5mzr9c4b0.cloudfront.net}}
-- {name: 🇮🇷IR-2.144.21.112-095, server: 2.144.21.112, port: 40443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: "🇫🇷FR-"2001:bc8:32d7:1a9::2"-096", server: "2001:bc8:32d7:1a9::2", port: 23388, type: vmess, uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /github.com/Alvin9999-newpac/fanqiang, tls: false, ws-headers: {Host: "2001:bc8:32d7:1a9::2"}}
-- {name: 🇭🇰HK-47.83.247.150-097, server: 47.83.247.150, port: 800, type: vmess, uuid: 59c06976-3009-48d5-89f3-bd94d4a120a0, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /x, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
-- {name: 🇭🇰HK-8.210.108.58-098, server: u2frxj0g13vdi0wo.v.3dns.vip, port: 443, type: vmess, uuid: f23bb427c1f94373876c2f43e9f790f3, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /ws-vmess, tls: true, ws-headers: {Host: U2FRxj0G13vDI0Wo.v.3dns.vip}}
-- {name: 🇦🇶NOWHERE-0.0.0.0-099, server: renderer-stream-2-62.mirra.now, port: 443, type: vmess, uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /api/v1/gpu-stream/socket, tls: true, ws-headers: {Host: renderer-stream-2-62.mirra.now}}
-- {name: 🇩🇪DE-88.198.82.150-100, server: 88.198.82.150, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
-- {name: 🇩🇪DE-88.198.82.150-101, server: 88.198.82.150, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇮🇹IT-202.50.253.27-028, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-029, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.99-030, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.54-031, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇩🇪DE-63.180.254.10-032, server: 63.180.254.10, port: 443, type: ss, cipher: aes-256-cfb, password: amazonskr05}
+- {name: 🇭🇰HK-219.77.96.182-033, server: v10.hdacd.com, port: 30807, type: vmess, uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484, alterId: 2, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: v10.hdacd.com}}
+- {name: 🇳🇱NL-147.90.41.75-034, server: 7d0a2gz0-7a0c.aws-agent.net, port: 12103, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.40.75-035, server: 7d0a2gz0-7a0c.aws-agent.net, port: 10115, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.41.76-036, server: 7d0a2gz0-7a0c.aws-agent.net, port: 12107, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.40.76-037, server: 7d0a2gz0-7a0c.aws-agent.net, port: 12102, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.40.96-038, server: 63182sh8-4d7b.aws-agent.net, port: 10125, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.40.96-039, server: 63182sh8-4d7b.aws-agent.net, port: 10125, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.41.76-040, server: 7d0a2gz0-7a0c.aws-agent.net, port: 10135, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.40.96-041, server: 63182sh8-4d7b.aws-agent.net, port: 10155, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.40.95-042, server: 63182sh8-4d7b.aws-agent.net, port: 12122, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.41.76-043, server: 7d0a2gz0-7a0c.aws-agent.net, port: 12142, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-147.90.40.96-044, server: 63182sh8-4d7b.aws-agent.net, port: 11171, type: trojan, password: AA885B42-133C-3828-FB69-E45105C06092, sni: m.ctrip.com, skip-cert-verify: true}
+- {name: 🇦🇶FASTLY-167.82.64.120-045, server: 167.82.64.120, port: 443, type: trojan, password: MiTiVPN, sni: firefox.com, skip-cert-verify: true}
+- {name: 🇦🇶FASTLY-167.82.64.120-046, server: 167.82.64.120, port: 443, type: trojan, password: MiTiVPN, sni: firefox.com, skip-cert-verify: true}
+- {name: 🇮🇹IT-202.50.253.63-047, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.27-048, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇦🇶FASTLY-167.82.64.120-049, server: 167.82.64.120, port: 443, type: trojan, password: MiTiVPN, sni: firefox.com, skip-cert-verify: true}
+- {name: 🇦🇶FASTLY-167.82.64.120-050, server: 167.82.64.120, port: 443, type: trojan, password: MiTiVPN, sni: firefox.com, skip-cert-verify: true}
+- {name: 🇮🇹IT-202.50.253.99-051, server: 202.50.253.99, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-052, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-053, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-054, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-055, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇺🇸US-147.90.234.133-056, server: tinkered-pennies-puppies.freesocks.work, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: hbGrpfvNrJsUmKmPbR3iY2}
+- {name: 🏁RELAY-104.18.23.63-057, server: www.ignitelimit.com, port: 443, type: trojan, password: humanity, skip-cert-verify: true}
+- {name: 🇭🇰HK-212.192.13.91-058, server: 212.192.13.91, port: "30129?", type: ss, cipher: aes-256-gcm, password: 7e1dd4c55bf85da5}
+- {name: 🇦🇶NOWHERE-0.0.0.0-059, server: chengbai02.ascwt179.com, port: "13223?", type: ss, cipher: aes-128-gcm, password: JVrsLLN1tkN8oXZO}
+- {name: 🇬🇧GB-82.38.31.35-060, server: 82.38.31.35, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A}
+- {name: "🇫🇷FR-"2001:bc8:32d7:225::3"-061", server: "2001:bc8:32d7:225::3", port: 55009, type: vmess, uuid: cd80d0a4-a8ef-4492-b956-da82a6cecaf9, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /0zNW56sF, tls: false, ws-headers: {Host: "2001:bc8:32d7:225::3"}}
+- {name: 🇲🇾MY-20.17.158.225-062, server: cindy52.ceoiii.com, port: 36803, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
+- {name: 🇲🇾MY-20.17.158.224-063, server: cindy50.ceoiii.com, port: 36801, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
+- {name: 🏁RELAY-104.21.88.77-064, server: blackshadow.dpdns.org, port: 443, type: trojan, password: 2bcfbfba-b446-4ad5-93ad-72af9e008f61, sni: blackshadow.dpdns.org, skip-cert-verify: true}
+- {name: 🇲🇾MY-20.17.158.224-065, server: cindy50.ceoiii.com, port: 36801, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
+- {name: 🇮🇷IR-94.182.88.61-066, server: 94.182.88.61, port: 2078, type: vmess, uuid: 8c207682-e007-4a0d-88a3-68b8638b3d10, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 94.182.88.61}}
+- {name: 🇷🇺RU-176.32.35.51-067, server: 176.32.35.51, port: "10910?", type: ss, cipher: aes-256-gcm, password: 895b4b796a357570}
+- {name: 🇷🇺RU-176.32.35.51-068, server: 176.32.35.51, port: "10916?", type: ss, cipher: aes-256-gcm, password: 895b4b796a357570}
+- {name: 🇷🇺RU-195.133.5.207-069, server: 195.133.5.207, port: "20188?", type: ss, cipher: aes-256-gcm, password: bdb313adf74c2ede}
+- {name: 🇳🇱NL-185.246.152.159-070, server: 185.246.152.159, port: 443, type: vmess, uuid: 5f72f180-b21b-4b7a-8484-240759012604, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /5f72f180-b21b-4b7a-8484-240759096785, tls: true, ws-headers: {Host: apjhdggyx.com}}
+- {name: 🏁RELAY-104.16.174.36-071, server: 104.16.174.36, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.225-072, server: 104.18.152.225, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.219-073, server: 104.18.152.219, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.73-074, server: 104.18.152.73, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.26.15.137-075, server: www.speedtest.org, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.152-076, server: 104.18.152.152, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.22.63-077, server: 104.18.22.63, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.133-078, server: 104.18.152.133, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-86.38.214.205-079, server: 86.38.214.205, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.77-080, server: 104.18.152.77, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.140-081, server: 104.18.152.140, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.174.44-082, server: 104.16.174.44, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.204-083, server: 104.18.152.204, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.174.117-084, server: 104.16.174.117, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.208-085, server: 104.18.152.208, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.74.2-086, server: www.speedtest.org, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.26.15.137-087, server: 104.26.15.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.111.4-088, server: 104.17.111.4, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.26.14.137-089, server: 104.26.14.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.73.213-090, server: 104.16.73.213, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.26.14.137-091, server: 104.26.14.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.26.14.137-092, server: 104.26.14.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.111.4-093, server: 104.17.111.4, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.229-094, server: 104.18.152.229, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.187-095, server: 104.18.152.187, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇺🇸US-216.24.57.7-096, server: 216.24.57.7, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.143-097, server: 104.18.152.143, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.207-098, server: 104.18.152.207, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇮🇷IR-2.144.21.150-099, server: 2.144.21.150, port: 2000, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇪🇪EE-109.206.241.10-100, server: 109.206.241.10, port: 449, type: trojan, password: oiiaB38ywjEHCWRs_O_a_1113_Il_KeyyyHop_Bes1, sni: russiapower.accesscam.org, skip-cert-verify: true}
+- {name: 🇳🇱NL-185.246.152.159-101, server: 185.246.152.159, port: 443, type: vmess, uuid: 5f72f180-b21b-4b7a-8484-240759012604, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /5f72f180-b21b-4b7a-8484-240759096785, tls: true, ws-headers: {Host: apjhdggyx.com}}
+- {name: 🇮🇷IR-2.144.21.112-102, server: 2.144.21.112, port: 40443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.12.149-103, server: 104.18.12.149, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-8.6.112.6-104, server: 8.6.112.6, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇦🇶NOWHERE-0.0.0.0-105, server: renderer-stream-2-62.mirra.now, port: 443, type: vmess, uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /api/v1/gpu-stream/socket, tls: true, ws-headers: {Host: renderer-stream-2-62.mirra.now}}
+- {name: 🏁RELAY-104.16.174.37-106, server: 104.16.174.37, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-188.114.97.7-107, server: 188.114.97.7, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.174.44-108, server: 104.16.174.44, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.26.15.137-109, server: 104.26.15.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.188.109-110, server: join-telegram-channel.tirexnet.kdns.fr, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇩🇪DE-88.198.82.150-111, server: 88.198.82.150, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.133-112, server: 104.18.152.133, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.174.101-113, server: 104.16.174.101, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇩🇪DE-185.220.100.168-114, server: 185.220.100.168, port: 443, type: trojan, password: humanity, sni: www.calmlunch.com, skip-cert-verify: true}
+- {name: 🇳🇱NL-104.40.254.240-115, server: c3.nastuh.link, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: y7KeRTzmH0vXT2kp}
+- {name: 🇦🇶CLOUDFRONT-18.238.109.26-116, server: www.true.th, port: 80, type: vmess, uuid: a150d554-e962-4632-829f-ee583ada3f95, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /htun, tls: false, ws-headers: {Host: d7pu5mzr9c4b0.cloudfront.net}}
+- {name: "🇫🇷FR-"2001:bc8:32d7:1a9::2"-117", server: "2001:bc8:32d7:1a9::2", port: 23388, type: vmess, uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /github.com/Alvin9999-newpac/fanqiang, tls: false, ws-headers: {Host: "2001:bc8:32d7:1a9::2"}}
+- {name: 🇨🇳CN-47.83.247.150-118, server: 47.83.247.150, port: 800, type: vmess, uuid: 59c06976-3009-48d5-89f3-bd94d4a120a0, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /x, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
+- {name: 🇨🇳CN-8.210.108.58-119, server: u2frxj0g13vdi0wo.v.3dns.vip, port: 443, type: vmess, uuid: f23bb427c1f94373876c2f43e9f790f3, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /ws-vmess, tls: true, ws-headers: {Host: U2FRxj0G13vDI0Wo.v.3dns.vip}}
+- {name: 🏁RELAY-188.114.97.3-120, server: hk2.998998.best, port: 443, type: vmess, uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /asivewritten, tls: true, ws-headers: {Host: server15.9966338.xyz}}
+- {name: 🏁RELAY-104.26.4.60-121, server: yg1.ygkkk.dpdns.org, port: 443, type: vmess, uuid: b2ba4a73-3123-479e-aa96-5973a9ecd0c0, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /b2ba4a73-3123-479e-aa96-5973a9ecd0c0-vm, tls: true, ws-headers: {Host: jmp1.907737.xyz}}
+- {name: 🏁RELAY-104.18.8.83-122, server: www.calmlunch.com, port: 443, type: trojan, password: humanity, sni: www.calmlunch.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.42.190-123, server: 104.18.42.190, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.221.194-124, server: 104.17.221.194, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.145.145-125, server: 104.17.145.145, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.49.122-126, server: 104.17.49.122, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.117.104-127, server: 104.17.117.104, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.26.3.162-128, server: 104.26.3.162, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.74.177-129, server: 172.67.74.177, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.67.89-130, server: 172.67.67.89, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.25.60.205-131, server: 104.25.60.205, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.94.180-132, server: 172.67.94.180, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.89.103-133, server: 172.67.89.103, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.203.46-134, server: 172.67.203.46, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.148.111-135, server: 104.17.148.111, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.135.68-136, server: 104.17.135.68, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.154.200-137, server: 104.19.154.200, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.28.254-138, server: 104.17.28.254, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.43.102-139, server: 104.19.43.102, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.24.144.224-140, server: 104.24.144.224, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.110.1-141, server: 104.17.110.1, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.0.1-142, server: 104.19.0.1, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.244.188-143, server: 104.16.244.188, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.61.37-144, server: 104.17.61.37, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.145.43-145, server: 104.17.145.43, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.0.1-146, server: 104.18.0.1, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.28.10-147, server: 104.17.28.10, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.53.114-148, server: 104.19.53.114, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-162.159.45.1-149, server: 162.159.45.1, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.245.194-150, server: 104.16.245.194, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.119.105-151, server: 104.17.119.105, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.155.44-152, server: 104.17.155.44, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.56.198-153, server: 104.19.56.198, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.240.177-154, server: 104.16.240.177, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇮🇹IT-202.50.253.63-155, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-156, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.90-157, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.54-158, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-159, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.99-160, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.18-161, server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-162, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🏁RELAY-104.17.17.238-163, server: 104.17.17.238, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.46.152-164, server: 104.19.46.152, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.203.46-165, server: 172.67.203.46, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.66.0.172-166, server: 172.66.0.172, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.203.46-167, server: 172.67.203.46, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.72.213-168, server: 104.18.72.213, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.65.1-169, server: 104.16.65.1, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.150.181-170, server: 172.64.150.181, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.229.7-171, server: 172.64.229.7, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.191.193-172, server: 104.17.191.193, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.212.207-173, server: 104.19.212.207, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.46.127-174, server: 104.18.46.127, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.167.134-175, server: 104.17.167.134, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.48.73-176, server: 104.19.48.73, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.144.215-177, server: 104.16.144.215, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.34.37-178, server: 104.19.34.37, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.162.3-179, server: 104.17.162.3, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-162.159.58.65-180, server: 162.159.58.65, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.38.127-181, server: 104.18.38.127, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.159.71-182, server: 104.17.159.71, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.154.144-183, server: 172.64.154.144, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.223.253-184, server: 104.18.223.253, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.251.219-185, server: 104.16.251.219, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.52.127-186, server: 172.64.52.127, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-198.41.216.1-187, server: 198.41.216.1, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.116.75-188, server: 104.17.116.75, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.255.167-189, server: 104.18.255.167, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-162.159.150.241-190, server: 162.159.150.241, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-38.207.177.204-191, server: 38.207.177.204, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-179.255.127.200-192, server: 179.255.127.200, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-179.255.136.189-193, server: 179.255.136.189, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-179.255.127.82-194, server: 179.255.127.82, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-179.255.127.45-195, server: 179.255.127.45, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-193.134.209.165-196, server: 193.134.209.165, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-179.255.157.247-197, server: 179.255.157.247, port: 8443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-31.76.0.15-198, server: 31.76.0.15, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-162.159.128.253-199, server: 162.159.128.253, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.66.0.118-200, server: 172.66.0.118, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-162.159.149.157-201, server: 162.159.149.157, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-68.64.180.218-202, server: 68.64.180.218, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-199.119.137.32-203, server: 199.119.137.32, port: 8443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-78.40.209.33-204, server: 78.40.209.33, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇺🇸US-165.215.250.14-205, server: 165.215.250.14, port: 443, type: trojan, password: humanity, sni: www.calmlunch.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.17.17.238-206, server: 104.17.17.238, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.46.152-207, server: 104.19.46.152, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.72.213-208, server: 104.18.72.213, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇨🇾CY-194.55.164.118-209, server: 194.55.164.118, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.66.0.172-210, server: 172.66.0.172, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.66.47.18-211, server: 172.66.47.18, port: 443, type: trojan, password: "e7TTceggMwUMg%2BaFN%3AF4", sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev, ws-path: "h=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560", skip-cert-verify: true}
+- {name: 🏁RELAY-104.19.64.105-212, server: 104.19.64.105, port: 443, type: trojan, password: humanity, sni: www.calmlunch.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.66.47.18-213, server: 172.66.47.18, port: 443, type: trojan, password: "e7TTceggMwUMg%2BaFN%3AF4", sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev, ws-path: "h=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560", skip-cert-verify: true}
+- {name: 🏁RELAY-162.159.61.183-214, server: 162.159.61.183, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.41.167-215, server: 104.18.41.167, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.154.219-216, server: 172.64.154.219, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.151.20-217, server: 172.64.151.20, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.35.31-218, server: 104.18.35.31, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.47.138-219, server: 104.18.47.138, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.155.36-220, server: 172.64.155.36, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.151.23-221, server: 172.64.151.23, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.39.55-222, server: 104.18.39.55, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.33.121-223, server: 104.18.33.121, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.149.78-224, server: 172.64.149.78, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.46.59-225, server: 104.18.46.59, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.64.153.224-226, server: 172.64.153.224, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇭🇰HK-103.219.195.65-227, server: 103.219.195.65, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇨🇳CN-47.57.181.17-228, server: 47.57.181.17, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇭🇰HK-103.69.128.221-229, server: 103.69.128.221, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇭🇰HK-45.196.235.64-230, server: 45.196.235.64, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.203.46-231, server: 172.67.203.46, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇦🇶FASTLY-167.82.64.120-232, server: 167.82.64.120, port: 443, type: trojan, password: MiTiVPN, sni: firefox.com, ws-path: "h=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", skip-cert-verify: true}
+- {name: 🇦🇶FASTLY-167.82.64.120-233, server: 167.82.64.120, port: 443, type: trojan, password: MiTiVPN, sni: firefox.com, ws-path: "h=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM", skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.203.46-234, server: 172.67.203.46, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇻🇳VN-103.161.178.72-235, server: 103.161.178.72, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇻🇳VN-103.161.179.36-236, server: 103.161.179.36, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇮🇹IT-202.50.253.81-237, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇨🇾CY-194.55.164.118-238, server: 194.55.164.118, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇦🇶FASTLY-167.82.64.120-239, server: 167.82.64.120, port: 443, type: trojan, password: MiTiVPN, sni: firefox.com, ws-path: "h=%2F", skip-cert-verify: true}
+- {name: 🇮🇹IT-202.50.253.27-240, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇹🇷TR-213.238.182.13-241, server: 213.238.182.13, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇸🇬SG-128.199.128.117-242, server: 128.199.128.117, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇸🇬SG-165.22.102.89-243, server: 165.22.102.89, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇸🇬SG-168.144.41.69-244, server: 168.144.41.69, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇸🇬SG-178.93.160.132-245, server: 178.93.160.132, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇸🇬SG-157.245.159.88-246, server: 157.245.159.88, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇸🇪SE-83.147.254.59-247, server: 83.147.254.59, port: 2053, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇸🇪SE-77.221.139.114-248, server: 77.221.139.114, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇸🇪SE-213.165.34.40-249, server: 213.165.34.40, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇷🇺RU-201.24.57.254-250, server: 201.24.57.254, port: 2053, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇷🇺RU-217.26.26.14-251, server: 217.26.26.14, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇵🇹PT-195.133.92.71-252, server: 195.133.92.71, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇳🇴NO-202.50.55.76-253, server: 202.50.55.76, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🏁RELAY-188.164.248.143-254, server: 188.164.248.143, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇳🇱NL-130.12.46.156-255, server: 130.12.46.156, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇲🇽MX-131.196.254.151-256, server: 131.196.254.151, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇲🇽MX-131.196.253.141-257, server: 131.196.253.141, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇲🇩MD-143.246.223.110-258, server: 143.246.223.110, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇲🇩MD-5.181.158.96-259, server: 5.181.158.96, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇰🇷KR-141.164.56.22-260, server: 141.164.56.22, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇰🇷KR-141.164.34.161-261, server: 141.164.34.161, port: 8443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇰🇷KR-54.116.249.102-262, server: 54.116.249.102, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇰🇷KR-103.218.173.218-263, server: 103.218.173.218, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇯🇵JP-35.78.243.103-264, server: 35.78.243.103, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇯🇵JP-212.192.221.107-265, server: 212.192.221.107, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇮🇹IT-213.109.192.6-266, server: 213.109.192.6, port: 8443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇭🇺HU-38.180.225.247-267, server: 38.180.225.247, port: 2053, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇬🇧GB-143.110.175.165-268, server: 143.110.175.165, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇫🇷FR-207.180.209.128-269, server: 207.180.209.128, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇫🇷FR-169.58.44.174-270, server: 169.58.44.174, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇪🇸ES-193.17.183.48-271, server: 193.17.183.48, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇪🇪EE-185.225.205.75-272, server: 185.225.205.75, port: 8443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇩🇪DE-202.61.198.53-273, server: 202.61.198.53, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇩🇪DE-165.22.89.207-274, server: 165.22.89.207, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇩🇪DE-108.165.236.229-275, server: 108.165.236.229, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇩🇪DE-144.31.120.77-276, server: 144.31.120.77, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇨🇿CZ-87.236.146.111-277, server: 87.236.146.111, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇨🇿CZ-141.133.174.88-278, server: 141.133.174.88, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇨🇾CY-5.253.29.83-279, server: 5.253.29.83, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇨🇭CH-83.228.199.3-280, server: 83.228.199.3, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇧🇬BG-82.118.18.179-281, server: 82.118.18.179, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇦🇪AE-46.174.142.238-282, server: 46.174.142.238, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, ws-path: "h=%2Fassignment", skip-cert-verify: true}
+- {name: 🇦🇶NOWHERE-0.0.0.0-283, server: v24.hdacd.com, port: 30824, type: vmess, uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484, alterId: 2, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: v24.hdacd.com}}
+- {name: 🏁RELAY-172.67.190.164-284, server: guanwang.awsno.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: true, ws-headers: {Host: guanwang.awsno.com}}
+- {name: 🇦🇶NOWHERE-0.0.0.0-285, server: v29.hdacd.com, port: 30829, type: vmess, uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484, alterId: 2, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: v29.hdacd.com}}
+- {name: 🇨🇳CN-120.48.133.162-286, server: 120.48.133.162, port: 10086, type: vmess, uuid: a01e5d56-464f-45b9-b600-164db4700162, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /, tls: false, ws-headers: {Host: 120.48.133.162}}
+- {name: 🇦🇶NOWHERE-0.0.0.0-287, server: v35.hdacd.com, port: 30835, type: vmess, uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484, alterId: 2, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: v35.hdacd.com}}
+- {name: 🇮🇹IT-202.50.253.81-288, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-289, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-290, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇨🇳CN-112.132.215.108-291, server: 112.132.215.108, port: 50002, type: vmess, uuid: 418048af-a293-4b99-9b0c-98ca3580dd24, alterId: 64, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 112.132.215.108}}
+- {name: 🇵🇱PL-45.144.48.32-292, server: 45.144.48.32, port: 56080, type: vmess, uuid: f4daaec7-0e1e-4c8e-97e8-cff5347c2dae, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 45.144.48.32}}
+- {name: 🇨🇳CN-43.136.81.236-293, server: v6.hdacd.com, port: 30806, type: vmess, uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484, alterId: 2, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: v6.hdacd.com}}
+- {name: 🇮🇹IT-202.50.253.90-294, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇯🇵JP-154.36.158.197-295, server: 154.36.158.197, port: 8388, type: ss, cipher: aes-256-gcm, password: BeaUf9c0AEWH40Pu}
+- {name: 🇮🇹IT-202.50.253.99-296, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇦🇶NOWHERE-0.0.0.0-297, server: v4.hdacd.com, port: 30804, type: vmess, uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484, alterId: 2, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: v4.hdacd.com}}
+- {name: 🏁RELAY-190.93.245.148-298, server: 190.93.245.148, port: 443, type: trojan, password: humanity, sni: www.pleadcourt.org, skip-cert-verify: true}
+- {name: 🇨🇳CN-47.76.57.83-299, server: 47.76.57.83, port: 443, type: vmess, uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /ws-vmess, tls: true, ws-headers: {Host: vah4urdzl3jdx5r2.v.3dns.vip}}
+- {name: 🇨🇳CN-47.244.120.197-300, server: 47.244.120.197, port: 36703, type: vmess, uuid: 45b83519-9c4f-4052-a11b-02e017b636d4, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /arki, tls: false, ws-headers: {Host: 47.244.120.197}}
+- {name: 🇨🇳CN-47.243.153.153-301, server: i2psm3knof5qjjix.v.3dns.vip, port: 443, type: vmess, uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /ws-vmess, tls: true, ws-headers: {Host: i2psm3knof5qjjix.v.3dns.vip}}
+- {name: 🇨🇳CN-8.217.254.88-302, server: 8.217.254.88, port: 443, type: vmess, uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /ws-vmess, tls: true, ws-headers: {Host: 2b9hwy8ocx7q74nm.v.3dns.vip}}
+- {name: 🇮🇹IT-202.50.253.27-303, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-304, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.99-305, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.90-306, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-307, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇳🇱NL-130.78.185.4-308, server: 130.78.185.4, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, skip-cert-verify: true}
+- {name: 🇷🇺RU-201.24.57.254-309, server: 201.24.57.254, port: 2053, type: trojan, password: humanity, sni: www.cordweave.com, skip-cert-verify: true}
+- {name: 🇵🇭PH-130.94.52.157-310, server: 130.94.52.157, port: 46298, type: trojan, password: 5t6i121em5lkmsmk, sni: ph001.zestapp778.com, skip-cert-verify: true}
+- {name: 🇵🇭PH-130.94.52.157-311, server: ph001.zestapp778.com, port: 46298, type: trojan, password: 5t6i121em5lkmsmk, sni: ph001.zestapp778.com, skip-cert-verify: true}
+- {name: 🇮🇹IT-202.50.253.36-312, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🏁RELAY-104.18.255.167-313, server: 104.18.255.167, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.72.213-314, server: 104.18.72.213, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, skip-cert-verify: true}
+- {name: 🏁RELAY-172.66.0.118-315, server: 172.66.0.118, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, skip-cert-verify: true}
+- {name: 🇺🇸US-179.255.132.76-316, server: 179.255.132.76, port: 443, type: trojan, password: humanity, sni: www.cordweave.com, skip-cert-verify: true}
